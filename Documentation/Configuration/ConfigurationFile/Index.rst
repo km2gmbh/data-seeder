@@ -50,26 +50,26 @@ This path can be overwritten when running the CLI command.
   :required: true
   :type: DataLoader
 
-   Configuration for how the static data should be loaded. See :ref:`DataLoader <configuration_data_loader>` options
+  Configuration for how the static data should be loaded. See :ref:`DataLoader <configuration_data_loader>` options
 
 .. confval:: fal
   :name: config-root-fal
   :required: true
   :type: object
 
-   FAL configuration. By now only the key :yaml:`storages` is supported.
+  FAL configuration. By now only the key :yaml:`storages` is supported.
 
 .. confval:: fal.storages
   :name: config-root-fal-storages
   :required: true
   :type: array
 
-   Configuration for FAL resource storages that should be created.
-   See :ref:`FAL storage options <configuration_fal_storage>` for more details.
+  Configuration for FAL resource storages that should be created.
+  See :ref:`FAL storage options <configuration_fal_storage>` for more details.
 
-   .. note::
+  .. note::
 
-     The first storage configured is marked as default storage.
+    The first storage configured is marked as default storage.
 
 .. confval:: ordering
   :name: config-root-ordering
@@ -116,8 +116,8 @@ DataLoader options
   :required: true
   :type: string
 
-   Name of the registered data loader. Available loaders provided by this extension: :yaml:`yaml`.
-   Additional loaders can be registered using dependency injection.
+  Name of the registered data loader. Available loaders provided by this extension: :yaml:`yaml`.
+  Additional loaders can be registered using dependency injection.
 
 .. confval:: options
   :name: config-data-loader-options
@@ -147,9 +147,9 @@ DataLoader options
     Only for :yaml:`yaml` data loader.
 
 .. confval:: options.path
-   :name: config-data-loader-options-path
-   :required: true
-   :type: string
+  :name: config-data-loader-options-path
+  :required: true
+  :type: string
 
   Relative path to the yaml file or folder, based on the type configuration.
 
@@ -175,7 +175,7 @@ FAL storage options
   :required: true
   :type: string
 
-   Unique identifier for this storage. Is used to assign files to this storage.
+  Unique identifier for this storage. Is used to assign files to this storage.
 
 .. confval:: storagePath
   :name: config-fal-storage-storage-path

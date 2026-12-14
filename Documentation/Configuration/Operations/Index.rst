@@ -43,7 +43,7 @@ Mostly used to get UIDs mapped to an env variable that can be used in TYPO3 (e.g
   :required: true
   :type: object
 
-   Can contain multiple key/identifiers. Each key represents one env-file.
+  Can contain multiple key/identifiers. Each key represents one env-file.
 
 .. confval:: envFiles.<identifier>.path
   :name: confval-config-operations-env-generator-env-files-path
