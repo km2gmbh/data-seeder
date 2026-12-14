@@ -6,10 +6,10 @@
 Operations
 ==========
 
-See :ref:`Operations <_configuration_operations>` for explanation an explanation what operations are used for.
+See :ref:`Operations <configuration_operations>` for an explanation of what operations are used for.
 
 Custom operations can be registered using the PHP attribute :php:`\KM2\DataSeeder\Attribute\Operation`.
-Operation can not be used to manipulate seeding data. See :ref:`Events <_developers_events>` for data manipulation.
+Operations cannot be used to manipulate seeding data. See :ref:`Events <developers_events>` for data manipulation.
 However they can be used to access and manipulate variables.
 
 .. code-block:: php
@@ -20,6 +20,9 @@ However they can be used to access and manipulate variables.
   namespace MyVendor\MyExtension\Operation;
 
   use KM2\DataSeeder\Attribute\Operation;
+  use KM2\DataSeeder\Configuration\DataTransferObject\Configuration;
+  use KM2\DataSeeder\DataHandling\Node\RootNode;
+  use KM2\DataSeeder\DataHandling\Variable\VariableCollection;
   use KM2\DataSeeder\Operation\OperationInterface;
 
   #[Operation(identifier: 'my-custom-operation', beforeDataSeeding: true)]
@@ -40,6 +43,9 @@ However they can be used to access and manipulate variables.
   namespace MyVendor\MyExtension\Operation;
 
   use KM2\DataSeeder\Attribute\Operation;
+  use KM2\DataSeeder\Configuration\DataTransferObject\Configuration;
+  use KM2\DataSeeder\DataHandling\Node\RootNode;
+  use KM2\DataSeeder\DataHandling\Variable\VariableCollection;
   use KM2\DataSeeder\Operation\OperationInterface;
 
   #[Operation(identifier: 'my-custom-operation')]

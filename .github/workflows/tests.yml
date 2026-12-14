@@ -70,3 +70,16 @@ jobs:
       - if: matrix.php == '8.4' && matrix.typo3 == '14.3'
         name: Run PhpStan v14
         run: composer phpstan
+
+  documentation:
+    name: 'Render documentation'
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Render documentation
+        run: |
+          docker run --rm --pull always -v "$(pwd)":/project \
+            ghcr.io/typo3-documentation/render-guides:latest \
+            --config=Documentation --no-progress --fail-on-log

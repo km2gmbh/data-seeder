@@ -12,9 +12,9 @@ But there is an easier and shorter way doing it.
 Relations can be defined as array of combined identifier or objects referencing to the child records.
 Below are examples for each relation type.
 
-* :ref:`File references <_configuration_relations_files>`
-* :ref:`Relations to existing records <_configuration_relations_existing_records>`
-* :ref:`Relations to new records <_configuration_relations_new_records>`
+* :ref:`File references <configuration_relations_files>`
+* :ref:`Relations to existing records <configuration_relations_existing_records>`
+* :ref:`Relations to new records <configuration_relations_new_records>`
 
 .. _configuration_relations_files:
 
@@ -46,7 +46,7 @@ Additional properties for `sys_file_reference` fields can be added.
 Relations to existing records
 -----------------------------
 
-Relations to existing records, no matter if its one-to-many, or many-to-many can be defined as an array of combined identifiers.
+Relations to existing records, no matter if it's one-to-many, or many-to-many can be defined as an array of combined identifiers.
 
 .. code-block:: yaml
 
@@ -73,12 +73,12 @@ Relations to existing records, no matter if its one-to-many, or many-to-many can
 Relations to new records
 ------------------------
 
-Relations to records that do not exist and can be easily created as relations.
+Records that do not exist yet can easily be created as relations.
 The structure is similar to structure creating new records. Just put them below the referencing property.
 
 .. note::
 
-  If no pid is given, that pid from the parent record is used (except if parent record is a page).
+  If no pid is given, the pid from the parent record is used (except if parent record is a page).
 
 .. code-block:: yaml
 

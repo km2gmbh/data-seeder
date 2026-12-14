@@ -9,11 +9,12 @@ Processors
 Processors are used to process single nodes and write data to the database.
 By default, this extension ships three processors:
 
-- :bash:`\KM2\DataSeeder\DataHandling\Processors\FilesProcessor` (sys_file)
 - :bash:`\KM2\DataSeeder\DataHandling\Processors\PagesProcessor` (pages)
+- :bash:`\KM2\DataSeeder\DataHandling\Processors\FilesProcessor` (sys_file)
 - :bash:`\KM2\DataSeeder\DataHandling\Processors\RecordProcessor` (records)
 
 These processors are checked and executed in displayed order for each node.
+The identifier in brackets can be used in :php:`before` and :php:`after` of custom processors.
 
 New processors can be registered by using the PHP attribute :bash:`\KM2\DataSeeder\Attribute\SeedingProcessor`.
 
@@ -26,11 +27,12 @@ New processors can be registered by using the PHP attribute :bash:`\KM2\DataSeed
 
   use KM2\DataSeeder\Attribute\SeedingProcessor;
   use KM2\DataSeeder\Configuration\DataTransferObject\Configuration;
+  use KM2\DataSeeder\DataHandling\Node\NodeInterface;
   use KM2\DataSeeder\DataHandling\Processors\ProcessorInterface;
   use KM2\DataSeeder\DataHandling\RuntimeValues;
 
   #[SeedingProcessor(identifier: 'categoryProcessor', before: ['records'], after: ['pages', 'sys_file'])]
-  class MyCustomOperation implements ProcessorInterface
+  class CategoryProcessor implements ProcessorInterface
   {
       protected Configuration $configuration;
 

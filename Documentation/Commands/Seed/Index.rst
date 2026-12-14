@@ -24,7 +24,9 @@ Options
    :default: seeder.yaml
    :type: string
 
-   Path to the configuration file relative to project root.
+   Path to the configuration file.
+   The path can be relative to the project root, absolute or an extension path like
+   :file:`EXT:my_extension/Configuration/seeder.yaml`.
 
 .. confval:: reset
    :name: seed-reset
@@ -32,7 +34,9 @@ Options
    :default: false
    :type: boolean
 
-   When given, the database is flushed before seeding data onto it.
+   When given, all tables of the database are dropped and recreated with
+   :bash:`database:updateschema` before seeding data onto it.
+   The folders of all configured FAL storages are emptied as well.
 
 .. confval:: no-interaction
    :name: seed-no-interaction

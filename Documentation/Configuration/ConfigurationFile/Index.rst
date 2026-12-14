@@ -7,8 +7,8 @@ Configuration file
 ==================
 
 This extension requires a configuration file in YAML format.
-By default the extension is looking for a `seeder.yaml` file in your projects root directory.
-This path can be overwritten when running the CLI command.
+By default the extension is looking for a :file:`seeder.yaml` file in your project's root directory.
+This path can be overwritten with the :ref:`config option <seed_command>` of the seed command.
 
 .. code-block:: yaml
   :caption: <project-root>/seeder.yaml
@@ -50,35 +50,35 @@ This path can be overwritten when running the CLI command.
   :required: true
   :type: DataLoader
 
-   Configuration for how the static data should be loaded. See :ref:`DataLoader <_configuration_data_loader>` options
+  Configuration for how the static data should be loaded. See :ref:`DataLoader <configuration_data_loader>` options
 
 .. confval:: fal
   :name: config-root-fal
   :required: true
   :type: object
 
-   FAL configuration. By now only the key :yaml:`storages` is supported.
+  FAL configuration. For now, only the key :yaml:`storages` is supported.
 
 .. confval:: fal.storages
   :name: config-root-fal-storages
   :required: true
   :type: array
 
-   Configuration for FAL resource storages that should be created.
-   See :ref:`FAL storage options <_configuration_fal_storage>` for more details.
+  Configuration for FAL resource storages that should be created.
+  See :ref:`FAL storage options <configuration_fal_storage>` for more details.
 
-   .. note::
+  .. note::
 
-     The first storage configured is marked as default storage.
+    The first storage configured is marked as default storage.
 
 .. confval:: ordering
   :name: config-root-ordering
-  :required: true
+  :required: false
   :type: array
 
   An array of database tables for setting the ordering of record processing.
   Any table can be used as a key and might have two properties: :yaml:`before` and :yaml:`after`.
-  Both keys are arrays themself and contain database table names.
+  Both keys are arrays themselves and contain database table names.
 
   .. code-block:: yaml
 
@@ -89,14 +89,16 @@ This path can be overwritten when running the CLI command.
 
   .. note::
 
-    The tables :bash:`pages` and :bash:`sys_file` are by default configured to the processed before the :bash:`tt_content` table.
+    By default, records are processed in the following order:
+    :sql:`sys_file_storage`, :sql:`sys_file`, :sql:`pages` and then :sql:`sys_category` and :sql:`tt_content`.
+    All other tables are processed afterwards, unless configured otherwise.
 
 .. confval:: operations
   :name: config-root-operations
-  :required: true
+  :required: false
   :type: object
 
-  There can be additional operations before and after the seeding. See :ref:`operations <_operations>` page.
+  There can be additional operations before and after the seeding. See :ref:`operations <configuration_operations>` page.
 
 
 .. _configuration_data_loader:
@@ -116,8 +118,8 @@ DataLoader options
   :required: true
   :type: string
 
-   Name of the registered data loader. Available loaders provided by this extension: :yaml:`yaml`.
-   Additional loaders can be registered using dependency injection.
+  Name of the registered data loader. Available loaders provided by this extension: :yaml:`yaml`.
+  Additional loaders can be registered using dependency injection.
 
 .. confval:: options
   :name: config-data-loader-options
@@ -133,25 +135,30 @@ DataLoader options
 
 .. confval:: options.type
   :name: config-data-loader-options-type
-  :required: true
+  :required: false
+  :default: folder
   :type: string
 
   Either :yaml:`folder` or :yaml:`file`.
 
-  Using :yaml:`folder` value, the loader will iterate through all subdirectories and load :bash:`*.yaml` files.
+  Using :yaml:`folder` value, the loader will iterate through all subdirectories and load :file:`*.yaml` files.
+  Files of a folder are loaded in alphabetical order before its subfolders.
+  Form definitions (:file:`*.form.yaml`) are skipped.
 
-  Using :yaml:`file` value, the riles needs to provide all data for seeding (imports can be used).
+  Using :yaml:`file` value, the file needs to provide all data for seeding (imports can be used).
 
   .. note::
 
     Only for :yaml:`yaml` data loader.
 
 .. confval:: options.path
-   :name: config-data-loader-options-path
-   :required: true
-   :type: string
+  :name: config-data-loader-options-path
+  :required: true
+  :type: string
 
-  Relative path to the yaml file or folder, based on the type configuration.
+  Path to the yaml file or folder, based on the type configuration.
+  The path can be relative to the project root, absolute or an extension path like
+  :file:`EXT:my_extension/Resources/Private/Seeds/`.
 
   .. note::
 
@@ -175,7 +182,7 @@ FAL storage options
   :required: true
   :type: string
 
-   Unique identifier for this storage. Is used to assign files to this storage.
+  Unique identifier for this storage. Is used to assign files to this storage.
 
 .. confval:: storagePath
   :name: config-fal-storage-storage-path
@@ -191,4 +198,4 @@ FAL storage options
   :required: false
   :type: string
 
-  Set the :bash:`bashUri` configuration for this storage.
+  Set the :bash:`baseUri` configuration for this storage.

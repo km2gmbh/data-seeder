@@ -20,8 +20,9 @@ Custom property converters can be registered by using the PHP attribute :bash:`\
 
   use KM2\DataSeeder\Attribute\PropertyConverter;
   use KM2\DataSeeder\Configuration\DataTransferObject\Configuration;
+  use KM2\DataSeeder\DataHandling\Node\NodeInterface;
   use KM2\DataSeeder\DataHandling\Property\Converter\PropertyConverterInterface;
-  use KM2\DataSeeder\DataHandling\Property\Property
+  use KM2\DataSeeder\DataHandling\Property\Property;
   use KM2\DataSeeder\DataHandling\RuntimeValues;
 
   #[PropertyConverter(identifier: 'replace-placeholder-property-converter', before: ['variable-property-converter'])]
@@ -44,11 +45,11 @@ Custom property converters can be registered by using the PHP attribute :bash:`\
       public function convert(Property $property, NodeInterface $node): bool
       {
           $propertyValue = $property->getValue();
-          if (!str_contains($propertyValue, '--placeholder--')) {
+          if (!is_string($propertyValue) || !str_contains($propertyValue, '--placeholder--')) {
               return false;
           }
 
-          $newPropertyValue = (string)str_replace('--placeholder--', 'Lorem ipsum', $propertyValue);
+          $newPropertyValue = str_replace('--placeholder--', 'Lorem ipsum', $propertyValue);
           $property->setValue($newPropertyValue);
 
           // When true is returned, property conversion is stopped for this property.

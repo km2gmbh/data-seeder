@@ -75,7 +75,7 @@ All files are added to the defined storage using FAL method including meta data 
   :type: string
 
   The identifier for the storage that should be used.
-  See :ref:`FAL storage options <_configuration_fal_storage>`.
+  See :ref:`FAL storage options <configuration_fal_storage>`.
 
 .. confval:: folder
   :name: config-records-files-folder
@@ -84,5 +84,5 @@ All files are added to the defined storage using FAL method including meta data 
 
   The target directory where the file is copied.
   Relative to storage base path.
-  Directory is created if is does not exist.
+  Directory is created if it does not exist.
 

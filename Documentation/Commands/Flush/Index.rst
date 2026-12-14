@@ -6,8 +6,8 @@
 Flush Command
 =============
 
-The command :bash:`database:flush` flush all database data.
-Command needs to be confirmed by user interaction in order to finish.
+The command :bash:`database:flush` flushes all database data.
+The command needs to be confirmed by user interaction in order to finish.
 
 Options
 =======

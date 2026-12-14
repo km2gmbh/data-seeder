@@ -12,7 +12,7 @@ The configuration is done inside the main configuration file.
 Operations are configured below the :bash:`operations` property.
 Each operation requires a unique identifier that contains the operation configuration.
 
-For creating custom operations, see the :ref:`Operations <_developers_operations>` page.
+For creating custom operations, see the :ref:`Operations <developers_operations>` page.
 
 This extension provides the following operations by default:
 
@@ -43,7 +43,7 @@ Mostly used to get UIDs mapped to an env variable that can be used in TYPO3 (e.g
   :required: true
   :type: object
 
-   Can contain multiple key/identifiers. Each key represents one env-file.
+  Can contain multiple key/identifiers. Each key represents one env-file.
 
 .. confval:: envFiles.<identifier>.path
   :name: confval-config-operations-env-generator-env-files-path
