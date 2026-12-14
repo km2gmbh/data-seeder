@@ -46,18 +46,23 @@ Because of the avoidance of using static UIDs, the seeding data is easily mainta
   :card-height: 100
 
     .. card:: :ref:`Introduction <introduction>`
+
       What is this extension about?
 
     .. card:: :ref:`Installation <installation>`
+
       Install the data seeder extension.
 
     .. card:: :ref:`Configuration <configuration>`
+
       What configuration options are available?
 
     .. card:: :ref:`Commands <commands>`
+
       What commands are provided?
 
     .. card:: :ref:`Developers <developers>`
+
       Developer corner for extending the extension.
 
 **Table of Contents**

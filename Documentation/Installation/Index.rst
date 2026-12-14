@@ -14,6 +14,7 @@ Install km2/data-seeder with Composer
 Install the extension via Composer:
 
 ..  code-block:: bash
+
     composer req --dev km2/data-seeder
 
 See also `Installing extensions, TYPO3 Getting started <https://docs.typo3.org/permalink/t3start:installing-extensions>`_.
@@ -42,4 +43,5 @@ To trigger the seed,
 run the following command.
 
 ..  code-block:: bash
+
     vendor/bin/typo3 database:seed --config "EXT:data_seeder/Resources/Private/Example/seeder.yaml"
