@@ -8,9 +8,9 @@ Events
 
 This extension provides multiple PSR-14 events for modifying runtime behavior.
 
-* :ref:`Before building node <_developers_events_before_building_node>`
-* :ref:`Initialize node <_developers_events_initialize_node>`
-* :ref:`Before processing node <_developers_events_before_processing_node>`
+* :ref:`Before building node <developers_events_before_building_node>`
+* :ref:`Initialize node <developers_events_initialize_node>`
+* :ref:`Before processing node <developers_events_before_processing_node>`
 
 .. _developers_events_before_building_node:
 
@@ -29,7 +29,7 @@ Initialize node
 
 Event: :php:`\KM2\DataSeeder\Event\InitializeRecordNodeEvent`
 
-This event is fired after :ref:`Before building node event <_developers_events_before_building_node>` but before the node is actional build.
+This event is fired after :ref:`Before building node event <developers_events_before_building_node>` but before the node is actional build.
 The raw data that is used for building the node is passend.
 A node can be created by a listener and set in the event.
 The default node building is skipped and the passend node is used.

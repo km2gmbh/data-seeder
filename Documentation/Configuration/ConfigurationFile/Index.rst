@@ -50,7 +50,7 @@ This path can be overwritten when running the CLI command.
   :required: true
   :type: DataLoader
 
-   Configuration for how the static data should be loaded. See :ref:`DataLoader <_configuration_data_loader>` options
+   Configuration for how the static data should be loaded. See :ref:`DataLoader <configuration_data_loader>` options
 
 .. confval:: fal
   :name: config-root-fal
@@ -65,7 +65,7 @@ This path can be overwritten when running the CLI command.
   :type: array
 
    Configuration for FAL resource storages that should be created.
-   See :ref:`FAL storage options <_configuration_fal_storage>` for more details.
+   See :ref:`FAL storage options <configuration_fal_storage>` for more details.
 
    .. note::
 
@@ -96,7 +96,7 @@ This path can be overwritten when running the CLI command.
   :required: true
   :type: object
 
-  There can be additional operations before and after the seeding. See :ref:`operations <_operations>` page.
+  There can be additional operations before and after the seeding. See :ref:`operations <configuration_operations>` page.
 
 
 .. _configuration_data_loader:

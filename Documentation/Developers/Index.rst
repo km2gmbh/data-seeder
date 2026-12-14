@@ -15,23 +15,23 @@ This extension can be extended in multiple places.
   :class: pb-4
   :card-height: 100
 
-    .. card:: :ref:`Events <_developers_events>`
+    .. card:: :ref:`Events <developers_events>`
 
       List of events provided by the extension.
 
-    .. card:: :ref:`Operations <_developers_operations>`
+    .. card:: :ref:`Operations <developers_operations>`
 
       Build new operations that can be run before or after data seeding.
 
-    .. card:: :ref:`Loaders <_developers_loaders>`
+    .. card:: :ref:`Loaders <developers_loaders>`
 
       Register new loaders for loading seeding data.
 
-    .. card:: :ref:`Processors <_developers_processors>`
+    .. card:: :ref:`Processors <developers_processors>`
 
       Register new processors for processing seeding data.
 
-    .. card:: :ref:`Property Converters <_developers_property_converters>`
+    .. card:: :ref:`Property Converters <developers_property_converters>`
 
       Register new property converters.
 

@@ -12,9 +12,9 @@ But there is an easier and shorter way doing it.
 Relations can be defined as array of combined identifier or objects referencing to the child records.
 Below are examples for each relation type.
 
-* :ref:`File references <_configuration_relations_files>`
-* :ref:`Relations to existing records <_configuration_relations_existing_records>`
-* :ref:`Relations to new records <_configuration_relations_new_records>`
+* :ref:`File references <configuration_relations_files>`
+* :ref:`Relations to existing records <configuration_relations_existing_records>`
+* :ref:`Relations to new records <configuration_relations_new_records>`
 
 .. _configuration_relations_files:
 

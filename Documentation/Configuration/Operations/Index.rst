@@ -12,7 +12,7 @@ The configuration is done inside the main configuration file.
 Operations are configured below the :bash:`operations` property.
 Each operation requires a unique identifier that contains the operation configuration.
 
-For creating custom operations, see the :ref:`Operations <_developers_operations>` page.
+For creating custom operations, see the :ref:`Operations <developers_operations>` page.
 
 This extension provides the following operations by default:
 

@@ -6,10 +6,10 @@
 Operations
 ==========
 
-See :ref:`Operations <_configuration_operations>` for explanation an explanation what operations are used for.
+See :ref:`Operations <configuration_operations>` for explanation an explanation what operations are used for.
 
 Custom operations can be registered using the PHP attribute :php:`\KM2\DataSeeder\Attribute\Operation`.
-Operation can not be used to manipulate seeding data. See :ref:`Events <_developers_events>` for data manipulation.
+Operation can not be used to manipulate seeding data. See :ref:`Events <developers_events>` for data manipulation.
 However they can be used to access and manipulate variables.
 
 .. code-block:: php

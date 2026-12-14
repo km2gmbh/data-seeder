@@ -12,7 +12,7 @@ The field name is optional. If not given, the field `uid` is used for replacemen
 
 There are some reserved / special identifiers:
 
-- :yaml:`{variable:<variable-name>}`: See :ref:`variables <_configuration_variables>`.
+- :yaml:`{variable:<variable-name>}`: See :ref:`variables <configuration_variables>`.
 - :yaml:`{pages:root}`: Will be replaced with :yaml:`0`.
 
 .. code-block:: yaml

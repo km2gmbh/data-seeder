@@ -45,19 +45,19 @@ Because of the avoidance of using static UIDs, the seeding data is easily mainta
   :class: pb-4
   :card-height: 100
 
-    .. card:: :ref:`Introduction <_introduction>`
+    .. card:: :ref:`Introduction <introduction>`
       What is this extension about?
 
-    .. card:: :ref:`Installation <_installation>`
+    .. card:: :ref:`Installation <installation>`
       Install the data seeder extension.
 
-    .. card:: :ref:`Configuration <_configuration>`
+    .. card:: :ref:`Configuration <configuration>`
       What configuration options are available?
 
-    .. card:: :ref:`Commands <_commands>`
+    .. card:: :ref:`Commands <commands>`
       What commands are provided?
 
-    .. card:: :ref:`Developers <_developers>`
+    .. card:: :ref:`Developers <developers>`
       Developer corner for extending the extension.
 
 **Table of Contents**
