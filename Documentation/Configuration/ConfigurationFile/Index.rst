@@ -7,8 +7,8 @@ Configuration file
 ==================
 
 This extension requires a configuration file in YAML format.
-By default the extension is looking for a `seeder.yaml` file in your projects root directory.
-This path can be overwritten when running the CLI command.
+By default the extension is looking for a :file:`seeder.yaml` file in your project's root directory.
+This path can be overwritten with the :ref:`config option <seed_command>` of the seed command.
 
 .. code-block:: yaml
   :caption: <project-root>/seeder.yaml
@@ -73,7 +73,7 @@ This path can be overwritten when running the CLI command.
 
 .. confval:: ordering
   :name: config-root-ordering
-  :required: true
+  :required: false
   :type: array
 
   An array of database tables for setting the ordering of record processing.
@@ -89,11 +89,13 @@ This path can be overwritten when running the CLI command.
 
   .. note::
 
-    The tables :bash:`pages` and :bash:`sys_file` are by default configured to the processed before the :bash:`tt_content` table.
+    By default, records are processed in the following order:
+    :sql:`sys_file_storage`, :sql:`sys_file`, :sql:`pages` and then :sql:`sys_category` and :sql:`tt_content`.
+    All other tables are processed afterwards, unless configured otherwise.
 
 .. confval:: operations
   :name: config-root-operations
-  :required: true
+  :required: false
   :type: object
 
   There can be additional operations before and after the seeding. See :ref:`operations <configuration_operations>` page.
@@ -133,14 +135,17 @@ DataLoader options
 
 .. confval:: options.type
   :name: config-data-loader-options-type
-  :required: true
+  :required: false
+  :default: folder
   :type: string
 
   Either :yaml:`folder` or :yaml:`file`.
 
-  Using :yaml:`folder` value, the loader will iterate through all subdirectories and load :bash:`*.yaml` files.
+  Using :yaml:`folder` value, the loader will iterate through all subdirectories and load :file:`*.yaml` files.
+  Files of a folder are loaded in alphabetical order before its subfolders.
+  Form definitions (:file:`*.form.yaml`) are skipped.
 
-  Using :yaml:`file` value, the riles needs to provide all data for seeding (imports can be used).
+  Using :yaml:`file` value, the file needs to provide all data for seeding (imports can be used).
 
   .. note::
 
@@ -151,7 +156,9 @@ DataLoader options
   :required: true
   :type: string
 
-  Relative path to the yaml file or folder, based on the type configuration.
+  Path to the yaml file or folder, based on the type configuration.
+  The path can be relative to the project root, absolute or an extension path like
+  :file:`EXT:my_extension/Resources/Private/Seeds/`.
 
   .. note::
 
@@ -191,4 +198,4 @@ FAL storage options
   :required: false
   :type: string
 
-  Set the :bash:`bashUri` configuration for this storage.
+  Set the :bash:`baseUri` configuration for this storage.
