@@ -57,7 +57,7 @@ This path can be overwritten with the :ref:`config option <seed_command>` of the
   :required: true
   :type: object
 
-  FAL configuration. By now only the key :yaml:`storages` is supported.
+  FAL configuration. For now, only the key :yaml:`storages` is supported.
 
 .. confval:: fal.storages
   :name: config-root-fal-storages
@@ -78,7 +78,7 @@ This path can be overwritten with the :ref:`config option <seed_command>` of the
 
   An array of database tables for setting the ordering of record processing.
   Any table can be used as a key and might have two properties: :yaml:`before` and :yaml:`after`.
-  Both keys are arrays themself and contain database table names.
+  Both keys are arrays themselves and contain database table names.
 
   .. code-block:: yaml
 

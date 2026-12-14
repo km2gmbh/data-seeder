@@ -34,7 +34,7 @@ There are multiple situations this might come in handy, like
 
 - providing development data for a project team
 - providing development data for extension development
-- providing testing data for 2e2 testing
+- providing testing data for e2e testing
 
 Because of the avoidance of using static UIDs, the seeding data is easily maintainable.
 

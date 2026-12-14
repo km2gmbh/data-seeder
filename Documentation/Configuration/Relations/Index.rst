@@ -46,7 +46,7 @@ Additional properties for `sys_file_reference` fields can be added.
 Relations to existing records
 -----------------------------
 
-Relations to existing records, no matter if its one-to-many, or many-to-many can be defined as an array of combined identifiers.
+Relations to existing records, no matter if it's one-to-many, or many-to-many can be defined as an array of combined identifiers.
 
 .. code-block:: yaml
 
@@ -73,12 +73,12 @@ Relations to existing records, no matter if its one-to-many, or many-to-many can
 Relations to new records
 ------------------------
 
-Relations to records that do not exist and can be easily created as relations.
+Records that do not exist yet can easily be created as relations.
 The structure is similar to structure creating new records. Just put them below the referencing property.
 
 .. note::
 
-  If no pid is given, that pid from the parent record is used (except if parent record is a page).
+  If no pid is given, the pid from the parent record is used (except if parent record is a page).
 
 .. code-block:: yaml
 

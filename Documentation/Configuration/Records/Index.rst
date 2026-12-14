@@ -84,5 +84,5 @@ All files are added to the defined storage using FAL method including meta data 
 
   The target directory where the file is copied.
   Relative to storage base path.
-  Directory is created if is does not exist.
+  Directory is created if it does not exist.
 

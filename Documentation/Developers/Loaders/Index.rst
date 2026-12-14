@@ -10,7 +10,7 @@ This extension provides a loader to handle YAML files containing the seeding dat
 See :ref:`Configuration file <configuration_file>` for an example.
 
 This section describes how custom loaders can be implemented.
-A custom loader needs to implements the interface :php:`\KM2\DataSeeder\DataHandling\Loader\DataLoaderInterface`
+A custom loader needs to implement the interface :php:`\KM2\DataSeeder\DataHandling\Loader\DataLoaderInterface`
 and requires the PHP attribute :php:`\KM2\DataSeeder\Attribute\DataLoader` to be set.
 
 .. code-block:: php

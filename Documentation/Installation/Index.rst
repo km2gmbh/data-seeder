@@ -33,7 +33,7 @@ and install it in the Extension Manager.
 
 .. warning::
    Do not install this extension on production systems.
-   It shouldn't brake anything, but also shouldn't be needed.
+   It shouldn't break anything, but also shouldn't be needed.
 
 Quick start
 ===========
