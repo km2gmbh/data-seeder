@@ -22,6 +22,8 @@ and requires the PHP attribute :php:`\KM2\DataSeeder\Attribute\DataLoader` to be
 
   use KM2\DataSeeder\Attribute\DataLoader;
   use KM2\DataSeeder\DataHandling\Loader\DataLoaderInterface;
+  use KM2\DataSeeder\DataHandling\SeedingData;
+  use KM2\DataSeeder\DataHandling\Variable\VariableCollection;
 
   #[DataLoader(identifier: 'myLoader')]
   class MyCustomLoader implements DataLoaderInterface

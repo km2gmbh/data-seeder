@@ -26,11 +26,12 @@ New processors can be registered by using the PHP attribute :bash:`\KM2\DataSeed
 
   use KM2\DataSeeder\Attribute\SeedingProcessor;
   use KM2\DataSeeder\Configuration\DataTransferObject\Configuration;
+  use KM2\DataSeeder\DataHandling\Node\NodeInterface;
   use KM2\DataSeeder\DataHandling\Processors\ProcessorInterface;
   use KM2\DataSeeder\DataHandling\RuntimeValues;
 
   #[SeedingProcessor(identifier: 'categoryProcessor', before: ['records'], after: ['pages', 'sys_file'])]
-  class MyCustomOperation implements ProcessorInterface
+  class CategoryProcessor implements ProcessorInterface
   {
       protected Configuration $configuration;
 
